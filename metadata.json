@@ -1,0 +1,7 @@
+{
+  "name": "Grammar Games Pro with Vision and Speech",
+  "description": "An interactive grammar learning application with multiple game modes, an AI tutor, image analysis, and text-to-speech capabilities powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
